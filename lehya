@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content=" width=device-width, initial-scale=1.0">
+    <title>certificate Generator</title>
+    <link href="https://drive.google.com/file/d/1BkwE7TeeSS18zPhN5ad8FFXG3PT-uYSx/view?usp=sharing">
+
+  </head>
+
+  <body>
+       <h1> Certificate Generator</h1>
+
+  </body>
+
+</html>
+
+<script>
+  // Function to generate a certificate
+  function generateCertificate() {
+    const name = document.getElementById('SODE LEHYA').value;
+    const course = document.getElementById('Front-end-developer').value;
+    const date = document.getElementById('21-06-2025').value;
+
+    if (name && course && date) {
+      const certificate = `
+        <h2>Certificate of Completion</h2>
+        <p>This is to certify that <strong>${name}</strong></p>
+        <p>has successfully completed the course <strong>${course}</strong></p>
+        <p>on <strong>${date}</strong>.</p>
+      `;
+      document.getElementById('certificate').innerHTML = certificate;
+    } else {
+      alert('Please fill in all fields.');
+    }
+  }
+
+
+
+     
